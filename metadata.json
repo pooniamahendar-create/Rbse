@@ -1,0 +1,6 @@
+{
+  "name": "RBSE Scholar",
+  "description": "Rajasthan Board (RBSE) Class 10 & 12 2027 syllabus model papers with answer keys, previous year question papers, chapter study notes, exam tips, board alerts, offline access, dark mode, and direct WhatsApp or Email sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
